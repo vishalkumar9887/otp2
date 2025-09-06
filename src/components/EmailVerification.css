@@ -1,0 +1,224 @@
+
+/* EmailVerification.css */
+.verification-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.verification-wrapper {
+  font-family: Arial, sans-serif;
+}
+/* 
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px ;
+  border-bottom:1px solid #ddd;
+} */
+
+.logo-text {
+  /* font-size: 28px;
+  font-weight: bold;
+  color: #2a2a2a;
+  text-decoration: underline;
+  text-decoration-color: grey;
+  text-decoration-thickness: 5px; */
+  margin-top: 38PX;
+  margin-left: 45PX;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 2rem;
+  text-decoration: underline;
+  text-decoration-color: grey;
+  text-decoration-thickness: 5PX;
+  
+}
+
+.verification-container {
+  display: flex;
+  min-height: 90vh;
+}
+
+/* .illustration-section {
+  flex: 1;
+  background: #f5f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+.illustration-section {
+  width: 55%;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.illustration img {
+  max-width: 65%;
+  margin-left: 90px;   /* image ko responsive banata hai */
+}
+
+.form-section {
+  margin-right: 60px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.illustration-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 2rem;
+}
+
+/* .phone-frame {
+  width: 300px;
+  height: 600px;
+  border-radius: 40px;
+  border: 12px solid #333;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  position: relative;
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  overflow: hidden;
+} */
+
+.illustration {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+}
+
+.form-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #0804f1;
+}
+
+p {
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.email-address {
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.code-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.code-input {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  font-size: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s, transform 0.2s;
+}
+
+.code-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+  transform: scale(1.1);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.verify-button {
+  width: 50%;
+  padding: 12px;
+  background-color: #000000;
+  color: #fff;
+
+  border: #000000;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.verify-button:hover {
+  background-color: #357abd;
+}
+
+.resend-section {
+  margin-top: 2rem;
+  color: #242424;
+  font-size: 
+  14px;
+}
+
+.resend-button {
+  background: none;
+  border: none;
+  color: #0c00f8;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+  margin-top: 0.5rem;
+  transition: opacity 0.3s;
+}
+
+.resend-button:disabled {
+  color: #0800f3;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .verification-container {
+    flex-direction: column;
+  }
+  
+  .illustration-section {
+    display: none;
+  }
+  
+  .form-section {
+    padding: 1rem;
+  }
+}
